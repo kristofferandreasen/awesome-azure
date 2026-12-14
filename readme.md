@@ -17,6 +17,7 @@ I would recommend everone getting started with Azure to take the [Azure Fundamen
 
 * [Azure Storage Explorer](https://azure.microsoft.com/en-us/features/storage-explorer/) - Desktop client to easily manage Storage anywhere from Windows, MacOS, and Linux
 * [Azure Resource Explorer](https://resources.azure.com/) - Allows you to view and edit Azure resource definitions directly from their JSON manfinests; effectively bypassing the API.
+* [CloudForge Azure Subnet Calculator](https://cloud4ge.com/tools/azure-subnet-calculator) - Calculates usable IPv4 addresses after Azure reservations and checks subnet splits and overlaps.
 
 ## Microsoft Azure Links
 * [Microsoft Azure Homepage](https://azure.microsoft.com/en-us/) - Visit Microsoft's web page describing the services they provide in Azure.
